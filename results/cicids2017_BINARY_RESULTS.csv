@@ -1,0 +1,5 @@
+method,method_name,dataset,accuracy_mean,accuracy_std,binary_f1_mean,binary_f1_std,macro_f1_mean,auc_mean,auc_std,minority_fnr_mean,minority_fnr_std,epsilon,comm_gb
+hybridfedshield,HybridFedShield (Proposed),CICIDS2017,0.8947,0.0190,0.8022,0.0416,,0.8745,0.0489,0.1681,0.1493,1.81,0.534
+fedavg,FedAvg (no DP),CICIDS2017,0.9855,0.0049,0.9724,0.0098,,0.9991,0.0003,0.0194,0.0254,inf,0.534
+dp_fedavg,DP-FedAvg,CICIDS2017,0.7653,0.0514,0.5370,0.1468,,0.7056,0.1062,0.4201,0.2990,1.86,0.534
+aldp_fl,ALDP-FL,CICIDS2017,0.8479,0.0204,0.7244,0.0382,,0.8259,0.0502,0.2204,0.1650,1.84,0.534

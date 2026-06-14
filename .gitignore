@@ -1,0 +1,13 @@
+# Datasets (too large for git, downloaded separately - see README)
+data/nslkdd/*.txt
+data/unswnb15/*.csv
+data/cicids2017/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
